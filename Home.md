@@ -15,7 +15,7 @@ Uma lista de estudantes
 * Estudantes: 
   * Nome, ID_estudante 
 
-### Listas da Turma 
+### Listas de Exercícios da Turma 
 
 * ID_turma 
 * Listas: 
