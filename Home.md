@@ -19,13 +19,13 @@ Uma lista de estudantes
 
 * ID_turma 
 * Listas: 
- * Descrição da lista, ID_lista 
+  * Descrição da lista, ID_lista 
 
 ### Submissões diárias da Turma 
 
 * ID_turma 
 * Datas:
- * Dia, mês, ano, quantidade de submissões 
+  * Dia, mês, ano, quantidade de submissões 
 
 
  
