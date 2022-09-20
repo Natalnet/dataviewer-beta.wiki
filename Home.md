@@ -21,6 +21,16 @@ Uma lista de estudantes
 * Listas: 
   * Descrição da lista, ID_lista 
 
+Exemplo:
+```json
+{"class_id":"59dfe476-1325", "lists":
+ [
+  {"list_id":"e1f0e8be-54fe", "description": "Exerícios de Opeardores Lógicos"},
+  {"list_id":"e1fdfsfasfe-5fde", "description": "Exerícios de Estruturas Condicionais"}
+ ]
+}
+``` 
+
 ### Submissões diárias da Turma 
 
 * ID_turma 
