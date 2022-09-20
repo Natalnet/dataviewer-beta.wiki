@@ -40,10 +40,10 @@ Exemplo:
 ```json
 {"class_id":"59dfe476-1325", "dates":
  [
-  {"date":["day":2,"month":10,"yaer":2022], "qtdSubmPDay": 5},
-  {"date":["day":3,"month":10,"yaer":2022], "qtdSubmPDay": 20},
-  {"date":["day":4,"month":10,"yaer":2022], "qtdSubmPDay": 24},
-  {"date":["day":5,"month":10,"yaer":2022], "qtdSubmPDay": 2}
+  {"date":["day":2,"month":10,"year":2022], "qtdSubmPDay": 5},
+  {"date":["day":3,"month":10,"year":2022], "qtdSubmPDay": 20},
+  {"date":["day":4,"month":10,"year":2022], "qtdSubmPDay": 24},
+  {"date":["day":5,"month":10,"year":2022], "qtdSubmPDay": 2}
  ]
 }
 ```
