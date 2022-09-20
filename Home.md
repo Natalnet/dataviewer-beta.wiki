@@ -13,7 +13,7 @@ As seções seguintes apresentam os dados para cada 'coleção de documentos' da
 Uma lista de estudantes 
 * ID_turma 
 * Estudantes: 
-  * Nome, ID_estudante 
+  * Matrícula, ID_estudante 
 
 ### Listas de Exercícios da Turma 
 
@@ -36,6 +36,17 @@ Exemplo:
 * ID_turma 
 * Datas:
   * Dia, mês, ano, quantidade de submissões 
+
+```json
+{"class_id":"59dfe476-1325", "dates":
+ [
+  {"date":["day":2,"month":10,"yaer":2022], "qtdSubmPDay": 5},
+  {"date":["day":3,"month":10,"yaer":2022], "qtdSubmPDay": 20},
+  {"date":["day":4,"month":10,"yaer":2022], "qtdSubmPDay": 24},
+  {"date":["day":5,"month":10,"yaer":2022], "qtdSubmPDay": 2}
+ ]
+}
+```
 
 
  
