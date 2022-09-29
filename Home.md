@@ -19,8 +19,8 @@ Uma lista de estudantes
 ```json
 {"class_id":"59dfe476-1325", "students":
  [
-  {"student_id":"e1f0e8be-54fe", "name": "José Silva", "matricula": "2002001234},
-  {"student_id":"e1fdfsfasfe-5fde", "name": "Maria Silva", "matricula": "2002001235},
+  {"student_id":"e1f0e8be-54fe", "name": "José Silva", "matricula": "2002001234"},
+  {"student_id":"e1fdfsfasfe-5fde", "name": "Maria Silva", "matricula": "2002001235"}
  ]
 }
 ``` 
