@@ -118,5 +118,12 @@ Exemplo:
  ]
 }
 ``` 
+
+### Usuário 
+
+* ID do usuário 
+* Nome completo 
+* E-mail 
+* Matrícula 
  
 
