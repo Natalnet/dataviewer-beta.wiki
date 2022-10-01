@@ -74,10 +74,10 @@ Organiza a quantidade de questões que o estudante acertou, errou e não fez.
  
 * ID_Estudante  
 * Listas: 
-  * Lista A, qt acertou, qt errou, qt não fez  
-  * Lista B, qt acertou, qt errou, qt não fez
-  * Lista C, qt acertou, qt errou, qt não fez 
-  * Lista D, qt acertou, qt errou, qt não fez
+  * Lista A, qt acerto, qt acerto parcial, qt erro, qt não fez  
+  * Lista B, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Lista C, qt acerto, qt acerto parcial, qt erro, qt não fez 
+  * Lista D, qt acerto, qt acerto parcial, qt erro, qt não fez
 
 ### Desempenho da turma por lista
 
@@ -85,10 +85,10 @@ Organiza a quantidade de questões que a turma acertou, errou e não fez. Pode s
  
 * ID_Turma  
 * Listas: 
-  * Lista A, qt acertou, qt errou, qt não fez  
-  * Lista B, qt acertou, qt errou, qt não fez
-  * Lista C, qt acertou, qt errou, qt não fez 
-  * Lista D, qt acertou, qt errou, qt não fez
+  * Lista A, qt acerto, qt acerto parcial, qt erro, qt não fez  
+  * Lista B, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Lista C, qt acerto, qt acerto parcial, qt erro, qt não fez 
+  * Lista D, qt acerto, qt acerto parcial, qt erro, qt não fez
 
 Exemplo: 
 ```json
