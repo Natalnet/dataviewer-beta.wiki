@@ -9,6 +9,16 @@ As seções seguintes apresentam os dados para cada 'coleção de documentos' da
 * Semestre 
 * ID_turma 
 
+### Turmas de cada professor 
+* ID_professor
+  * turmas 
+
+```json
+{"professor_id":"59dfe476-1325", "classes":
+ ["e1f0e8be-54fe", "e1fdfsfasfe-5fde", "edsgesfasfefde" ]
+}
+``` 
+
 ### Turma de Estudantes 
 
 Uma lista de estudantes 
