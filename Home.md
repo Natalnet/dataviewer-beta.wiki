@@ -104,17 +104,17 @@ Exemplo:
 ### Desempenho do aluno por assunto
 * ID_Estudante  
 * Assuntos: 
-  * Operadores, acertou, errou, não fez  
-  * Condições, acertou, errou, não fez
-  * Repetição, acertou, errou, não fez
-  * Vetores, acertou, errou, não fez
+  * Operadores, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Condições, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Repetição, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Vetores, qt acerto, qt acerto parcial, qt erro, qt não fez
 
 Exemplo:
 ```json
 {"class_id":"59dfe476-1325", "lists":
  [
-  {"list_id":"e1f0e8be-54fe", "description": "Exerícios de Opeardores Lógicos"},
-  {"list_id":"e1fdfsfasfe-5fde", "description": "Exerícios de Estruturas Condicionais"}
+  {"subject": "Operadores Aritméticos", "hits":"23", "errors":"5", "partial":"34", "no answer":30},
+  {"subject": "Estruturas Condicionais", "hits":"3", "errors":"15", "partial":"4", "no answer":45},
  ]
 }
 ``` 
