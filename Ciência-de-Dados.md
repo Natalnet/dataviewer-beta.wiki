@@ -1,5 +1,3 @@
-# Ciência de Dados
-
 
 ## Coleções de Documentos 
 As seções seguintes apresentam os dados para cada 'coleção de documentos' da base de dados. 
