@@ -1,5 +1,4 @@
-# Arquitetura 
-
+ 
 Arquitetura Back-end for Front-end. 
 
 * Estratégia de login
