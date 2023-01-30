@@ -1,4 +1,4 @@
-# Login - BackEnd (detalhamento da funcionalidade)
+# Login BackEnd (detalhamento da funcionalidade)
 
 ## Introdução
 Esse documento visa detalhar as estratégias, tecnologias e algoritmos que serão implementados no contexto de autenticação e autorização do sistema no lado do BackEnd.
