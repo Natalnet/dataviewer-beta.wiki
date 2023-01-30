@@ -1,4 +1,4 @@
-# Login (detalhamento da funcionalidade)
+# Login - FrontEnd (detalhamento da funcionalidade)
 
 ## 💡 Introdução
 Esse documento visa detalhar as estratégias, tecnologias e algoritmos que serão implementados no contexto de autenticação e autorização do sistema.
