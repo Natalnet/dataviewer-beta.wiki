@@ -63,7 +63,7 @@ Se tudo ocorrer bem, você verá logs de sucesso como:
 
 ### Como executar o Frontend
 
-No frontend também escrevemos código com typescript, utilizando `React` e `Nextjs`.
+No _frontend_ utilizamos `React` e `Nextjs`.
 
 Atualmente, para executar esse projeto localmente você só precisa seguir estes passos:
 
