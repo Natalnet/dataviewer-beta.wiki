@@ -5,13 +5,15 @@ Esse documento visa detalhar as estratégias, tecnologias e algoritmos que serã
 
 ## 🛠️ Tecnologias
 
-- NextAuth
-  - [NextAuth.js](https://next-auth.js.org/getting-started/introduction) é uma solução completa para lidar com autenticação no Next.js
-  - Foi desenhada para suportar diversos provedores (providers) de autenticação. Ex: Auth0, Github, Google, Apple.
-  - Suporte embutido (bult-in) para [MySQL, MariaDB, Postgres, SQL Server, MongoDB and SQLite](https://next-auth.js.org/configuration/databases)
-
-...continua
+- JSON Web Token (JWT): token usado como credencial para acesso às rotas do _backend_.
+- Cookie: uma informação armazenada no formato de texto pelo nevagador de internet. 
+  
 
 ## Algoritmo 
+A autenticação tem como base o JWT, em que o _backend_ fornece um token para indicar que a autenticação ocorreu com sucesso. 
+Os principais passo do algoritmo é: 
+* Usuário entra com login e senha no _frontend_
+* 
+
 
 ## Referências 
