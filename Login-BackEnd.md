@@ -70,6 +70,8 @@ Toda essa estratégia foi facilmente implementada utilizando o `Nestjs` e o `Pas
   ```
 
 ## Referências
-[https://docs.nestjs.com/security/authentication](https://docs.nestjs.com/security/authentication)
 
-[https://github.com/jaredhanson/passport](https://github.com/jaredhanson/passport)
+* [https://docs.nestjs.com/security/authentication](https://docs.nestjs.com/security/authentication)
+* [https://github.com/jaredhanson/passport](https://github.com/jaredhanson/passport)
+* [NestJs JWT - Access Tokens & Refresh Tokens - Ultimate Guide](https://www.youtube.com/watch?v=uAKzFhE3rxU)
+* [NestJs Course for Beginners - Create a REST API](https://www.youtube.com/watch?v=GHTA143_b-s)
