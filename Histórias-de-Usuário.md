@@ -1,5 +1,5 @@
 ## Listagem 
-* Como Professor, quero visualizar o progresso dos estudantes de uma turma, para acompanhar a evolução do aprendizado da turma 
+* Como Professor, quero visualizar o progresso dos estudantes de uma turma, para acompanhar a evolução do aprendizado da turma. 
 * Como Professor, quero visualizar a quantidade de submissões dos estudantes da minha turma, para conhecer mais sobre o engajamento da turma nas atividades do curso. 
 
 ## Referências 
