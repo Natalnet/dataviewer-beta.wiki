@@ -17,4 +17,4 @@ Os principais passo do algoritmo é:
 
 
 ## Referências 
-*[Next.js - Autenticação JWT com back-end próprio - Code/Drops #72](https://www.youtube.com/watch?v=pvrKHpXGO8E) 
+* [Next.js - Autenticação JWT com back-end próprio - Code/Drops #72](https://www.youtube.com/watch?v=pvrKHpXGO8E) 
