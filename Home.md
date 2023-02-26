@@ -9,3 +9,6 @@
 ## Bibliotecas utilizadas no _Frontend_
 Para gerenciamento de cookies
 * Nookies 
+
+Para conexão com o _backend_ 
+* Axios
