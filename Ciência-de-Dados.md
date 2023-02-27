@@ -125,4 +125,10 @@ Exemplo:
 * E-mail 
 * Matrícula 
  
+## Referências 
+
+* [Crud completo com NestJS e MongoDB - NestJS para Iniciantes](https://www.youtube.com/watch?v=6mXi2RY5Wtw) 
+* [Mongoose Crash Course - Beginner Through Advanced](https://www.youtube.com/watch?v=DZBGEVgL2eE) 
+* [NestJS tutorial for Beginners 4 - Backend Using Nest JS and MongoDB - Mongoose](https://www.youtube.com/watch?v=L3JZhj9Odfg) 
+* [Nest.js with MongoDB - Complete Example](https://www.youtube.com/watch?v=ulfU5vY6I78)
 
