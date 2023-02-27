@@ -15,7 +15,7 @@ Estratégias de implantação da aplicação
     * Constrói a imagem do contêiner usando _Cloud Build_.  
   * `$ gcloud run deploy --image gcr.io/PROJECT-ID/dataviewer --project PROJECT-ID --platform managed`
     * Realiza a implantação da imagem gerada 
-  * *PROJECT-ID* é o nome do projeto criado através do console do "Google Cloud"  
+  * **PROJECT-ID** é o nome do projeto criado através do console do "Google Cloud"  
 
 
 
