@@ -2,14 +2,19 @@ Estratégias de implantação da aplicação
 
 ## Ambiente de Teste 
 
+### _Frontend_ 
 * Criar um contêiner usando Docker 
+  *`$ docker build -t nextjs-docker . `
+  *`$ docker run -p 3000:3000 nextjs-docker`
+    * Para executar 
 * Enviar para nuvem da _Google_ com o serviço _cloud run_
   * `$ gcloud auth login`
   * `$ gcloud config set project PROJECT_ID` 
-  * `$ gcloud builds submit --tag gcr.io/PROJECT-ID/nome-imagem --project PROJECT-ID`
-    * Constroi a imagem do contêiner usando _Cloud Build_.  
-  * `$ gcloud run deploy --image gcr.io/PROJECT-ID/helloworld --project PROJECT-ID --platform managed`
-    * 
+  * `$ gcloud builds submit --tag gcr.io/PROJECT-ID/dataviewer --project PROJECT-ID`
+    * Constrói a imagem do contêiner usando _Cloud Build_.  
+  * `$ gcloud run deploy --image gcr.io/PROJECT-ID/dataviewer --project PROJECT-ID --platform managed`
+    * Realiza a implantação da imagem gerada 
+  * *PROJECT-ID* é o nome do projeto criado através do console do "Google Cloud"  
 
 
 
