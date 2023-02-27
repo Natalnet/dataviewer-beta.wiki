@@ -4,9 +4,10 @@ Estratégias de implantação da aplicação
 
 ### _Frontend_ 
 * Criar um contêiner usando Docker 
-  *`$ docker build -t nextjs-docker . `
-  *`$ docker run -p 3000:3000 nextjs-docker`
+  * `$ docker build -t nextjs-docker . `
+  * `$ docker run -p 3000:3000 nextjs-docker`
     * Para executar 
+
 * Enviar para nuvem da _Google_ com o serviço _cloud run_
   * `$ gcloud auth login`
   * `$ gcloud config set project PROJECT_ID` 
