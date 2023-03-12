@@ -2,6 +2,24 @@ Documentação da API do _backend_
 ## Autenticação 
 
 ### Realizar login [POST /auth/login] 
+* Attributes
+  * email: e-mail 
+  * password: senha 
+* Request (application/json) 
+  * Body: 
+```json
+	{
+	   "email": "joao@gmail.com", 
+	   "password": "xxxxx"
+	} 
+```
+* Response
+  * Body 
+```json
+	{
+	   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImpAZ21haWwuY29tIiwic3ViIjoiNjQwZDNjYmE0Y2NkY2ZkM2E0ODczMjYxIiwiaWF0IjoxNjc4NTg5MTU4LCJleHAiOjE2Nzg2NzU1NTh9.hA31FJ1Ghf_pfxNFsYO0F_WAtc3ft43Le8xtgx1Uxx0"
+	}
+```
 
 ## Usuários 
 
@@ -16,7 +34,7 @@ Documentação da API do _backend_
 	{
 	   "name": "João",
 	   "email": "joao@gmail.com", 
-	   "password": "1234"
+	   "password": "xxxxx"
 	} 
 ```
 * Response
