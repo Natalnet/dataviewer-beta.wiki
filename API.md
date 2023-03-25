@@ -49,7 +49,7 @@ Documentação da API do _backend_
 
 ## Professores 
 
-### Consultar turmas [POST /teachers/classes] 
+### Consultar turmas [POST /classes/teachers] 
 Retorna a relação de turmas de um professor. A identificação do professor é realizada através do e-mail do professor e as turmas identificadas através de seus códigos.  
 
 
