@@ -12,3 +12,6 @@ Para gerenciamento de cookies
 
 Para conexão com o _backend_ 
 * Axios
+
+Para construção de gráficos
+* ReCharts 
