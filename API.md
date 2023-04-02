@@ -25,7 +25,6 @@ Documentação da API do _backend_
 
 ### Cadastrar um novo usuário [POST /users] 
 * Attributes
-  * name: nome do usuário 
   * email: e-mail 
   * password: senha 
 * Request (application/json) 
@@ -47,10 +46,10 @@ Documentação da API do _backend_
 	}
 ```
 
-## Professores 
+## Turmas
 
-### Consultar turmas [POST /classes/teachers] 
-Retorna a relação de turmas de um professor. A identificação do professor é realizada através do e-mail do professor e as turmas identificadas através de seus códigos.  
+### Consultar turmas [GET /classes] 
+Retorna a relação de turmas de um professor.
 
 
 * Request (application/json)
@@ -60,7 +59,107 @@ Retorna a relação de turmas de um professor. A identificação do professor é
 ```
   * Response 200 (application/json)
 ```json
-	{ 
-	  "email" : "maria@gmail.com ", "classes" :  [ "b676-c8df9a2c2072" , "59dfe476-1325-433f" ] 
+[
+	{
+		"class_id": "8394d1cb-86b5-4b90-bc62",
+		"name": "LoP - Turma 03",
+		"year": 2020,
+		"semester": 2,
+		"description": "ECT2203 - Lógica de Programação (LoP), Turma 03 de 2020.2"
+	},
+	{
+		"class_id": "8f055c33-00ad-4284-aec8",
+		"name": "LoP - Turma 02",
+		"year": 2021,
+		"semester": 1,
+		"description": "ECT2203 - Lógica de Programação (LoP), Turma 02 de 2021.1"
 	}
+]
+```
+
+### Consultar desempenho de uma turma em cada lista de exercício [GET /classes/lists/:id] 
+Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. 
+
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+	{
+		"fullName": "(Lop) Estruturas de decisão - Múltiplas decisões",
+		"acertos": 244,
+		"erros": 0,
+		"restantes": 554
+	},
+	{
+		"fullName": "Repetição condicional - Lista Resolvida (LOP)",
+		"acertos": 133,
+		"erros": 5,
+		"restantes": 300
+	},
+	{
+		"fullName": "Repetição condicional - Lista de Exercícios (LOP)",
+		"acertos": 132,
+		"erros": 6,
+		"restantes": 445
+	},
+]
+```
+
+### Consultar desempenho de uma turma em cada assunto [GET /classes/listsubject/:id] 
+Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. Considera os assuntos da ementa do curso. 
+
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+	{
+		"fullName": "Estruturas Condicionais",
+		"acertos": 642,
+		"erros": 5,
+		"restantes": 1824
+	},
+	{
+		"fullName": "Estruturas de Repetição",
+		"acertos": 401,
+		"erros": 15,
+		"restantes": 1408
+	}
+]
+```
+
+### Consultar desempenho de uma turma para os níveis de dificuldade das questões [GET /classes/difficulties/:id] 
+Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma para cada nível de dificuldade de exercícios. 
+
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+	{
+		"fullName": 1,
+		"acertos": 602,
+		"erros": 12,
+		"restantes": 991
+	},
+	{
+		"fullName": 2,
+		"acertos": 1253,
+		"erros": 22,
+		"restantes": 2443
+	},
+]
 ```
