@@ -17,6 +17,18 @@ Estratégias de implantação da aplicação
     * Realiza a implantação da imagem gerada 
   * **PROJECT-ID** é o nome do projeto criado através do console do "Google Cloud"  
 
+* Exemplo de comandos resumidos para realizar _deploy_ de uma nova versão:
+ 
+```bash
+$Env:PROJECT_ID='id-do-projeto-123'
+
+gcloud config set project $Env:PROJECT_ID
+
+gcloud builds submit --tag gcr.io/$Env:PROJECT_ID/dataviewer-t2 --project $Env:PROJECT_ID 
+
+gcloud run deploy --image gcr.io/$Env:PROJECT_ID/dataviewer-t2 --project $Env:PROJECT_ID --platform managed
+```
+
 
 Sugestões para estudo: 
 * [Hcode: Aprenda a como CONTEINERIZAR com Docker sua Aplicação NestJS](https://www.youtube.com/watch?v=fqr0mhQrASU)
