@@ -16,7 +16,8 @@ Questões de investigação
 Ferramentas: 
 * Python (Livro: Ensine Seus Filhos a Programar) 
 * _Pandas_, _NumPy_ e _Matplotlib_ - Estudo, manipulação, transformação e visualização de dados (Livro: _Python Data Science Handbook_) 
-* _Machine Learning_ - (Livro: _Introduction to machine learning with Python_) 
+* _Machine Learning_  (Livro: _Introduction to machine learning with Python_) 
+* Apache _AirFlow_ - Para criar "pipelines" de dados (https://airflow.apache.org/) 
 
 
 ### Referências 
