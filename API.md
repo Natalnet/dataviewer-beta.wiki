@@ -44,6 +44,32 @@ Documentação da API do _backend_
 	}
 ```
 
+
+### Dados do perfil do usuário [GET /users/profile] 
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+
+* Request (application/json) 
+  * Body: 
+```json
+	{
+	   "email": "joao@gmail.com", 
+	   "name": "João Silva"
+	} 
+```
+* Response
+  * Body 
+```json
+	{
+	   "id": "63fa75162738193acf513c6d",
+	   "email": "joao@gmail.com",
+	}
+```
+
 ## Turmas
 
 ### Consultar turmas [GET /classes] 
