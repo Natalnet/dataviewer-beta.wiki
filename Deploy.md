@@ -37,6 +37,21 @@ Sugestões para estudo:
 
 
 ### _Backend_ 
+* Configurações importantes 
+  * A porta do contêiner é a 3333
+  * É preciso configurar as variáveis de ambiente: NODE_ENV, DATABASE_HOST
+
+* Exemplo de comandos resumidos para realizar _deploy_ de uma nova versão:
+ 
+```bash
+$Env:PROJECT_ID='id-do-projeto-api-123'
+
+gcloud config set project $Env:PROJECT_ID
+
+gcloud builds submit --tag gcr.io/$Env:PROJECT_ID/api-dataviewer --project $Env:PROJECT_ID 
+
+gcloud run deploy --image gcr.io/$Env:PROJECT_ID/api-dataviewer --project $Env:PROJECT_ID --platform managed --set-env-vars FOO=bar,NODE_ENV="test" 
+```
 
 Sugestões para estudo: 
 * [Deploy a Serverless NestJS App to Google Cloud Run](https://www.youtube.com/watch?v=ZmfDlUAokYc)
