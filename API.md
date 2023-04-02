@@ -17,7 +17,7 @@ Documentação da API do _backend_
   * Body 
 ```json
 	{
-	   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImpAZ21haWwuY29tIiwic3ViIjoiNjQwZDNjYmE0Y2NkY2ZkM2E0ODczMjYxIiwiaWF0IjoxNjc4NTg5MTU4LCJleHAiOjE2Nzg2NzU1NTh9.hA31FJ1Ghf_pfxNFsYO0F_WAtc3ft43Le8xtgx1Uxx0"
+	   "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWF"
 	}
 ```
 
@@ -31,7 +31,6 @@ Documentação da API do _backend_
   * Body: 
 ```json
 	{
-	   "name": "João",
 	   "email": "joao@gmail.com", 
 	   "password": "xxxxx"
 	} 
@@ -42,7 +41,6 @@ Documentação da API do _backend_
 	{
 	   "id": "63fa75162738193acf513c6d",
 	   "email": "joao@gmail.com",
-	   "name": "João"
 	}
 ```
 
