@@ -15,7 +15,8 @@ Questões de investigação
 
 Ferramentas: 
 * Python (Livro: Ensine Seus Filhos a Programar) 
-* _Pandas_, _NumPy_ e _Matplotlib_ - Estudo, manipulação, transformação e visualização de dados (Livro: Python Data Science Handbook) 
+* _Pandas_, _NumPy_ e _Matplotlib_ - Estudo, manipulação, transformação e visualização de dados (Livro: _Python Data Science Handbook_) 
+* _Machine Learning_ - (Livro: _Introduction to machine learning with Python_) 
 
 
 ### Referências 
@@ -23,5 +24,6 @@ Ferramentas:
 * FILATRO, ANDREA CRISTINA. Data Science na Educação: Presencial, a Distância e Corporativa: Presencial, a Distância e Corporativa. Saraiva Educação SA, 2020.
 * MATTHES, Eric. Curso Intensivo de Python: Uma introdução prática e baseada em projetos à programação. Novatec Editora, 2016. 
 * VANDERPLAS, Jake. Python data science handbook: Essential tools for working with data. " O'Reilly Media, Inc.", 2016.
-
-* Mais referências: https://github.com/Natalnet/ModulosDeEstudo/blob/master/DataScience/trilha_data_science.md 
+* MÜLLER, Andreas C.; GUIDO, Sarah. Introduction to machine learning with Python: a guide for data scientists. " O'Reilly Media, Inc.", 2016.
+* [Outras referências](https://github.com/ect-info/ml/blob/master/outras_referencias.md)
+* [Mais referências avançadas](https://github.com/Natalnet/ModulosDeEstudo/blob/master/DataScience/trilha_data_science.md) 
