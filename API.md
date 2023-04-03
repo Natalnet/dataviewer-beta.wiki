@@ -214,7 +214,7 @@ Retorna o nome, id e o progresso (em porcentagem) do estudante de uma turma.
     },
     {
       "name": "Miguel Viana",
-      progress: "24",
+      "progress": "24",
       "id": "yNkQxXeTLeuoXR"
     },
 ]
