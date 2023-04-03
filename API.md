@@ -203,19 +203,19 @@ Retorna o nome, id e o progresso (em porcentagem) do estudante de uma turma.
 ```json
 [
     {
-      name: 'Davi da Rosa',
-      progress: '57',
-      id: 'kMyLWXKlNlYTYc'
+      "name": "Davi da Rosa",
+      "progress": "57",
+      "id": "kMyLWXKlNlYTYc"
     },
     {
-      name: 'Leandro Costela',
-      progress: '16',
-      id: 'dqYRuGPogQEuYz'
+      "name": "Leandro Costela",
+      "progress": "16",
+      "id": "dqYRuGPogQEuYz"
     },
     {
-      name: 'Miguel Viana',
-      progress: '24',
-      id: 'yNkQxXeTLeuoXR'
+      "name": "Miguel Viana",
+      progress: "24",
+      "id": "yNkQxXeTLeuoXR"
     },
 ]
 ```
