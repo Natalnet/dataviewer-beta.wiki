@@ -162,6 +162,7 @@ Retorna a quantidade de erros, acertos e questões não respondidas entres os al
 ```
 
 ### Consultar desempenho de uma turma para os níveis de dificuldade das questões [GET /classes/difficulties/:id] 
+
 Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma para cada nível de dificuldade de exercícios. 
 
 
@@ -185,5 +186,36 @@ Retorna a quantidade de erros, acertos e questões não respondidas entres os al
 		"erros": 22,
 		"restantes": 2443
 	},
+]
+```
+
+### Consultar desempenho geral dos estudantes de uma turma [GET /classes/students] 
+
+Retorna o nome, id e o progresso (em porcentagem) do estudante de uma turma.  
+
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+    {
+      name: 'Davi da Rosa',
+      progress: '57',
+      id: 'kMyLWXKlNlYTYc'
+    },
+    {
+      name: 'Leandro Costela',
+      progress: '16',
+      id: 'dqYRuGPogQEuYz'
+    },
+    {
+      name: 'Miguel Viana',
+      progress: '24',
+      id: 'yNkQxXeTLeuoXR'
+    },
 ]
 ```
