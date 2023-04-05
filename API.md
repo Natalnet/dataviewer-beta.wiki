@@ -102,7 +102,7 @@ Retorna a relação de turmas de um professor.
 ```
 
 ### Consultar desempenho de uma turma em cada lista de exercício [GET /classes/lists/:id] 
-Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. 
+Recebe o id de uma turma e retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. 
 
 
 * Request (application/json)
@@ -135,7 +135,7 @@ Retorna a quantidade de erros, acertos e questões não respondidas entres os al
 ```
 
 ### Consultar desempenho de uma turma em cada assunto [GET /classes/listsubject/:id] 
-Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. Considera os assuntos da ementa do curso. 
+Recebe o id de uma turma e retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma. Considera os assuntos da ementa do curso. 
 
 
 * Request (application/json)
@@ -163,7 +163,7 @@ Retorna a quantidade de erros, acertos e questões não respondidas entres os al
 
 ### Consultar desempenho de uma turma para os níveis de dificuldade das questões [GET /classes/difficulties/:id] 
 
-Retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma para cada nível de dificuldade de exercícios. 
+Recebe o id de uma turma e retorna a quantidade de erros, acertos e questões não respondidas entres os alunos de uma turma para cada nível de dificuldade de exercícios. 
 
 
 * Request (application/json)
@@ -189,9 +189,9 @@ Retorna a quantidade de erros, acertos e questões não respondidas entres os al
 ]
 ```
 
-### Consultar desempenho geral dos estudantes de uma turma [GET /classes/students] 
+### Consultar desempenho geral dos estudantes de uma turma [GET /classes/students/:id] 
 
-Retorna o nome, id e o progresso (em porcentagem) do estudante de uma turma.  
+Recebe o id de uma turma e retorna o nome, id e o progresso (em porcentagem) dos estudantes de uma turma.  
 
 
 * Request (application/json)
