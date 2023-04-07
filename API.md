@@ -219,3 +219,30 @@ Recebe o id de uma turma e retorna o nome, id e o progresso (em porcentagem) dos
     },
 ]
 ```
+
+## Estudantes 
+### Consultar desempenho de uma turma em cada lista de exercício [GET /students/lists?id_class=:id_class&id_student=:id_student] 
+Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id do estudante) e retorna o progresso em cada lista de exercício.  
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+	{
+		"fullName": "(Lop) Estruturas de decisão - Múltiplas decisões",
+		"progress": 100
+	},
+	{
+		"fullName": "Repetição condicional - Lista Resolvida (LOP)",
+		"progress": 50
+	},
+	{
+		"fullName": "Repetição condicional - Lista de Exercícios (LOP)",
+		"progress": 30
+	},
+]
+```
