@@ -39,6 +39,12 @@ Esta seção apresenta o passo a passo de como o desenvolvedor pode executar o c
 
 Nosso backend é escrito em `typescript` e nós também utilizamos um framework chamado `Nestjs`.
 
+Você deve configurar as variáveis de ambiente em um arquivo '.env' na raiz do projeto, um exemplo resumido do conteúdo deste arquivo é o seguinte: 
+```env
+NODE_ENV="development"
+DATABASE_HOST="mongodb+srv://XXXXXXXXX"
+```
+
 Atualmente, para conseguir executar o backend localmente, você deve seguir estes passos:
 
 ⚠️ **OBS: Execute esses comandos na raiz do projeto do backend** ⚠️
