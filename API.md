@@ -248,7 +248,7 @@ Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id 
 ```
 
 ## Coordenador 
-### Consultar métricas de desempenho todas das disciplinas [GET /coordinator/:year/:semester ] 
+### Consultar métricas de desempenho todas das disciplinas [GET /coordinator/:year/:semester] 
 Recebe, através da rota, duas informações (ano e semestre) e retorna o desempenho de todas as turmas daquele semestre. 
 
 * Request (application/json)
@@ -266,7 +266,7 @@ Recebe, através da rota, duas informações (ano e semestre) e retorna o desemp
 }
 ```
 
-### Consultar métricas de desempenho de uma disciplina por semestre [GET /coordinator/subject/:code/:semester ] 
+### Consultar métricas de desempenho de uma disciplina por semestre [GET /coordinator/subject/:code/:semester] 
 Recebe, através desta rota, duas informações (código e semestre) e retorna as informações de desempenho da disciplina com o código e semestre desejado.  
 
 
