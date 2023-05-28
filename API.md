@@ -246,3 +246,10 @@ Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id 
 	},
 ]
 ```
+
+## Coordenador 
+### Consultar métricas de desempenho todas das disciplinas [GET /coordinator/:year/:semester ] 
+Recebe, através da rota, duas informações (ano e semestre) e retorna o desempenho de todas as turmas daquele semestre. 
+
+
+
