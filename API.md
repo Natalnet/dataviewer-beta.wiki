@@ -251,5 +251,51 @@ Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id 
 ### Consultar métricas de desempenho todas das disciplinas [GET /coordinator/:year/:semester ] 
 Recebe, através da rota, duas informações (ano e semestre) e retorna o desempenho de todas as turmas daquele semestre. 
 
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+
+```json
+{ 
+	"year": 2020,
+	"performaceRate": 0.7123,
+	"semester": 2
+}
+```
+
+### Consultar métricas de desempenho de uma disciplina por semestre [GET /coordinator/subject/:code/:semester ] 
+Recebe, através desta rota, duas informações (código e semestre) e retorna as informações de desempenho da disciplina com o código e semestre desejado.  
+
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+
+```json
+{ 
+	 
+	"semester": "2017.1",
+	"approved": 3,
+	"approvedByGrade": 0,
+	"canceled": 0,
+	"Code": "AAA001",
+	"disapproved": 0,
+	"disapprovedByAbsence": 0,
+	"disapprovedByGrade": 0,
+	"disapprovedByGradeAndAbsence": 0,
+	"disapprovedByMeanAbsence": 0,
+	"excluded": 0,
+	"locked": 0,
+	"name": "INTRODUCAO A XXXX"
+}
+```
+
+
 
 
