@@ -5,8 +5,11 @@ Ao contrário dos bancos de dados relacionais tradicionais, o MongoDB não utili
 
 # Coleções de Documentos
 
-## 
+## Notas nas Listas de um Estudante 
 
+Nome: `studentlistgrades` 
+
+Exemplo de dados:
 ```json
 {
   "_id":{"$oid":"647bad59a72"},
@@ -19,7 +22,6 @@ Ao contrário dos bancos de dados relacionais tradicionais, o MongoDB não utili
     {"description":"Vetores - Lista de Exercícios (LOP)","percent":{"$numberDouble":"85.7142857143"}},        
     {"description":"Repetição condicional - Lista Prática (LOP)","percent":{"$numberDouble":"100.0"}},
     {"description":"Vetores - Lista Prática (LOP)","percent":{"$numberDouble":"100.0"}},
-    ...
   ]
 }
 ```
