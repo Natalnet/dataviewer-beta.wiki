@@ -96,9 +96,26 @@ Neste caso, apenas uma lista e sua respectiva nota (_progress_), pois a resposta
  MongooseModule.forFeature([{name: StudentListGrades.name, schema: StudentListGradesSchema}])
 ``` 
 
-  O `MongooseModule` é usado para integrar o `Mongoose` em um módulo da aplicação. O método `forFeature()` é usado para registrar modelos do `Mongoose` em um módulo específico, neste caso `StudentsModule`. Ao fazer isso, o módulo é configurado para usar os modelos registrados ao lidar com as operações relacionadas a esses modelos, como consultas, criações, atualizações e exclusões no banco de dados. 
+  O `MongooseModule` é usado para integrar o `Mongoose` em um módulo da aplicação. O método `forFeature()` é usado para registrar modelos do `Mongoose` em um módulo específico, neste caso `StudentsModule`. Ao fazer isso, o módulo é configurado para usar os modelos registrados ao lidar com as operações relacionadas a esses modelos, como consultas, criações, atualizações e exclusões no banco de dados. Parâmetros do método `forFeature()`: 
+* `name`: É o nome do modelo no banco de dados que será usado para referenciar o modelo no contexto do módulo da aplicação NestJS.
+* `schema`: É o esquema do Mongoose associado ao modelo.
 
+Exemplo do módulo de estudantes, `StudentsModule`, com o "registro": 
+```javascript
+import { Module } from '@nestjs/common';
+import { MongooseModule } from '@nestjs/mongoose';
+import { StudentListGrades, StudentListGradesSchema } from './schemas/studentlistgrades.schema';
+import { StudentsController } from './students.controller';
+import { StudentsService } from './students.service';
 
+@Module({
+  imports: [ MongooseModule.forFeature([{name: StudentListGrades.name, schema: StudentListGradesSchema}])],
+  controllers: [StudentsController],
+  providers: [StudentsService]
+})
+export class StudentsModule {}
+``` 
+ 
 
 # Referências 
 
