@@ -74,6 +74,32 @@ export const StudentListGradesSchema = SchemaFactory.createForClass(StudentListG
 
 O método `SchemaFactory.createForClass()` é um recurso fornecido pelo Módulo do Mongoose para facilitar a criação de "schemas" a partir de classes TypeScript. No contexto do Mongoose, os documentos são instâncias de modelos que representam dados específicos no banco de dados MongoDB. No NestJS, ao utilizar o Mongoose, esses documentos "hydrated" (`HydratedDocument`)  são recebidos como resultado de consultas ao banco de dados e pode ser manipulados e utilizados na aplicação.
 
+### DTO 
+
+"DTO" é uma sigla para "_Data Transfer Object_" (Objeto de Transferência de Dados). O DTO é um padrão de projeto que representa uma estrutura de dados simples e independente de tecnologia usada para transferir dados entre diferentes camadas ou componentes de uma aplicação. No NestJS, os DTOs são usados principalmente para definir a estrutura dos dados que são transferidos entre os controladores (_controllers_) e os serviços (services) da aplicação, especialmente em operações de criação, atualização e consulta de dados no banco de dados.
+
+O exemplo a seguir mostrar um DTO para a consulta das notas das listas de um estudante: 
+```javascript
+export class StudentListGradesDto {
+  fullName: string; 
+  progress: number;  
+}
+``` 
+Neste caso, apenas uma lista e sua respectiva nota (_progress_), pois a resposta da API será um vetor de `StudentListGradesDto `. 
+
+### Registrar Modelos 
+
+  O registro de modelos refere-se ao processo de fornecer ao Mongoose as informações necessárias para mapear e interagir com as coleções de dados no MongoDB. Um "modelo" é uma classe que define a estrutura e o comportamento dos documentos em uma coleção do MongoDB. Ele fornece uma interface para criar, consultar, atualizar e excluir documentos no banco de dados, além de definir validações, métodos personalizados e outras configurações específicas. 
+
+  O código abaixo mostrar como registar ou relacionar, no módulo estudante, a coleção `studentlistgrades` com o modelo `StudentListGrades`, defino pelo seu respectivo esquema: 
+```javascript
+ MongooseModule.forFeature([{name: StudentListGrades.name, schema: StudentListGradesSchema}])
+``` 
+
+  O `MongooseModule` é usado para integrar o `Mongoose` em um módulo da aplicação. O método `forFeature()` é usado para registrar modelos do `Mongoose` em um módulo específico, neste caso `StudentsModule`. Ao fazer isso, o módulo é configurado para usar os modelos registrados ao lidar com as operações relacionadas a esses modelos, como consultas, criações, atualizações e exclusões no banco de dados. 
+
+
+
 # Referências 
 
 * Parte do texto desta página foi gerado com auxílio do [ChatGPT](https://chat.openai.com) 
