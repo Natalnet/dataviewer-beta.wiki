@@ -25,8 +25,9 @@ $ nest g service students
  
 Dentro do controlador, você pode ter vários métodos de roteamento decorados com diferentes decoradores HTTP, como `@Get()`, `@Post()`, `@Put()`, `@Delete()`, entre outros, para lidar com diferentes tipos de solicitações HTTP. Um controlador em NestJS é uma classe anotada com `@Controller` que gerencia as solicitações HTTP recebidas pela aplicação e retorna as respostas apropriadas. Eles são responsáveis por lidar com o roteamento das solicitações. 
 
-O conceito de "provider" refere-se à disponibilização de instâncias de classes ou valores que podem ser injetados em outras partes da aplicação por meio do mecanismo de injeção de dependência. O "provider" é associado ao conceito de "service" (serviço), que é uma classe decorada com @Injectable() e fornece funcionalidades específicas para a aplicação.
+O conceito de "provider" refere-se à disponibilização de instâncias de classes ou valores que podem ser injetados em outras partes da aplicação por meio do mecanismo de injeção de dependência. O "provider" é associado ao conceito de "service" (serviço), que é uma classe decorada com `@Injectable()` e fornece funcionalidades específicas para a aplicação.
 
+# Referências 
 
-
+* Parte do texto desta página foi gerado com auxílio do [ChatGPT](https://chat.openai.com) 
   
