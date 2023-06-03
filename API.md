@@ -221,8 +221,8 @@ Recebe o id de uma turma e retorna o nome, id e o progresso (em porcentagem) dos
 ```
 
 ## Estudantes 
-### Consultar desempenho de uma turma em cada lista de exercício [GET /students/lists?id_class=:id_class&id_student=:id_student] 
-Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id do estudante) e retorna o progresso em cada lista de exercício.  
+### Consultar desempenho de uma turma em cada lista de exercício [GET /students/listgrades/:id] 
+Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id do estudante) e retorna o progresso em cada lista de exercício. A primeira versão foi implementada sem o 'id da turma'. 
 
 * Request (application/json)
   * Headers
