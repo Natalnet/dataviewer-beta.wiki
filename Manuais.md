@@ -41,8 +41,13 @@ export class StudentsController {
   }
 }
 ```
+### Esquemas
 
-Para retornar os dados das listas será necessário um 'schema' que represente no código JavaScript os dados contidos no banco de dados. Como estamos trabalhando com MongoDB neste projeto, o esquema deve representar um elemento de uma coleção de documentos do banco de dados. Este esquema tem nome 'StudentListGrades' e descrito no arquivo 'studentlistgrades.schema.ts' na pasta 'schemas' dentro da pasta do módulo de estudantes. 
+No contexto do NestJS e Mongoose, um "schema" refere-se à estrutura e definição de um documento no banco de dados MongoDB. Mongoose é uma biblioteca do Node.js que fornece uma camada de modelagem para interagir com o MongoDB de forma mais conveniente.
+
+Em NestJS, o Mongoose é frequentemente usado para trabalhar com bancos de dados MongoDB, e o "schema" é uma parte central dessa integração. O Mongoose permite definir schemas para descrever a estrutura dos documentos armazenados no banco de dados. Um _schema_ no Mongoose é uma representação da estrutura de um documento MongoDB e define os campos, tipos de dados, validações, opções de índice e outras configurações relacionadas aos dados armazenados. É uma forma de garantir que os documentos no banco de dados estejam em conformidade com uma estrutura específica.
+
+Por exemplo, para retornar os dados das listas é necessário um "schema" que represente no código JavaScript os dados contidos no banco de dados. Como estamos trabalhando com MongoDB neste projeto, o esquema deve representar um elemento de uma coleção de documentos do banco de dados. Este esquema tem nome `StudentListGrades` e descrito no arquivo `studentlistgrades.schema.ts` na pasta `schemas` dentro da pasta do módulo de estudantes. 
 
  ```javascript
 import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
@@ -66,6 +71,8 @@ export type StudentListGradesDocument = HydratedDocument<StudentListGrades>
 
 export const StudentListGradesSchema = SchemaFactory.createForClass(StudentListGrades)
 ``` 
+
+O método `SchemaFactory.createForClass()` é um recurso fornecido pelo Módulo do Mongoose para facilitar a criação de "schemas" a partir de classes TypeScript. No contexto do Mongoose, os documentos são instâncias de modelos que representam dados específicos no banco de dados MongoDB. No NestJS, ao utilizar o Mongoose, esses documentos "hydrated" (`HydratedDocument`)  são recebidos como resultado de consultas ao banco de dados e pode ser manipulados e utilizados na aplicação.
 
 # Referências 
 
