@@ -27,6 +27,46 @@ Dentro do controlador, você pode ter vários métodos de roteamento decorados c
 
 O conceito de "provider" refere-se à disponibilização de instâncias de classes ou valores que podem ser injetados em outras partes da aplicação por meio do mecanismo de injeção de dependência. O "provider" é associado ao conceito de "service" (serviço), que é uma classe decorada com `@Injectable()` e fornece funcionalidades específicas para a aplicação.
 
+Para criar uma rota 'get' basta adicionar o _decorator_ @Get('nome rota') e escolher o nome para a nova rota. O código abaixo, mostrar uma rota de nome `listgrades/:id` para acessar as notas de todas as listas de um estudante: 
+```javascript
+import { Controller, Get, Param } from '@nestjs/common';
+
+@Controller('students')
+export class StudentsController { 
+
+  @Get('listgrades/:id')
+  findListGradesById(@Param('id') id: string) {
+    ...
+    return  ... 
+  }
+}
+```
+
+Para retornar os dados das listas será necessário um 'schema' que represente no código JavaScript os dados contidos no banco de dados. Como estamos trabalhando com MongoDB neste projeto, o esquema deve representar um elemento de uma coleção de documentos do banco de dados. Este esquema tem nome 'StudentListGrades' e descrito no arquivo 'studentlistgrades.schema.ts' na pasta 'schemas' dentro da pasta do módulo de estudantes. 
+
+ ```javascript
+import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
+import { HydratedDocument } from "mongoose";
+
+class StudentList {
+  description: string; 
+  percent: number;
+}
+
+@Schema()
+export class StudentListGrades {
+  @Prop()
+  student_id: string;
+
+  @Prop()
+  lists: StudentList[]; 
+}
+
+export type StudentListGradesDocument = HydratedDocument<StudentListGrades>
+
+export const StudentListGradesSchema = SchemaFactory.createForClass(StudentListGrades)
+``` 
+
 # Referências 
 
 * Parte do texto desta página foi gerado com auxílio do [ChatGPT](https://chat.openai.com) 
