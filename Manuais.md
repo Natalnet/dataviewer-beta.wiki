@@ -116,6 +116,56 @@ import { StudentsService } from './students.service';
 export class StudentsModule {}
 ``` 
  
+### Serviço
+
+Um serviço é uma classe responsável por lidar com a lógica de negócios da aplicação. Ele encapsula operações e regras de negócio específicas, fornecendo uma abstração para a manipulação de dados ou execução de tarefas. Os serviços, geralmente, são utilizados para tratar operações complexas, como interações com banco de dados, chamadas a APIs externas, validações de dados, cálculos e qualquer outra lógica que não se enquadre diretamente nas responsabilidades dos controladores.
+
+Para recuperar um documento do banco de dados é necessário instanciar o modelo vinculado a coleção de documentos, no contexto do MongoDB. O exemplo abaixo mostrar como instanciar o documento 'Notas das listas do estudante' através de injeção de dependência no arquivo `student.service.ts`: 
+```javascript
+...
+constructor(
+    @InjectModel(StudentListGrades.name) private readonly studentListGradesModel: Model<StudentListGradesDocument>
+  ) {}
+...
+```
+A busca de um documento específico pode ser realizada pelo modelo instanciado acima `studentListGradesModel` e o método `findOne` é fornecido pelo biblioteca mongoose. O método abaixo retorna um DTO de 'Notas das listas do estudante' e converte os atributos que vem do banco de dados para o padrão adotado no restante do sistema, _frontend_ e _backend_: 
+
+```javascript
+async findStudentListGrades(id: string): Promise<StudentListGradesDto[]> {
+
+    const data = await this.studentListGradesModel.findOne({student_id: id}).exec();
+    if (!data) return [];
+    console.log(data['lists']) 
+
+    return data['lists'].map((l) => ({
+      fullName: l.description, 
+      progress: l.percent,
+ 
+    }));
+  }
+```
+
+### Controlador 
+
+Um controlador, _controller_, é uma classe responsável por lidar com as requisições HTTP recebidas pela aplicação e fornecer uma resposta adequada. Ele age como uma camada intermediária entre as rotas e a lógica de negócios da aplicação. Os controllers no NestJS são responsáveis por receber as requisições HTTP, extrair os dados necessários, chamar os serviços apropriados para processar esses dados e retornar uma resposta ao cliente. Eles ajudam a manter a separação de responsabilidades e a organização do código, facilitando a construção de APIs RESTful.
+
+Para atender uma requisição GET na rota `students/listgrades/:id`, por exemplo, é necessário usar o decorador `@Get()` associado ao método que vai responder a requisição, neste caso o método `findListGradesById`.  A proteção da rota, contra usuários não autorizados, é realizada através do decorador `@UseGuards()`. Para ter acesso ao serviço `StudentService`, um parâmentro é definido com o tipo desta classe, `StudentService`: 
+```javascript
+import { Controller, Get, Param, UseGuards } from '@nestjs/common';
+import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { StudentsService } from './students.service';
+
+@Controller('students')
+export class StudentsController {
+  constructor(private studentService: StudentsService) {}
+
+  @UseGuards(JwtAuthGuard)
+  @Get('listgrades/:id')
+  findListGradesById(@Param('id') id: string) {
+    return this.studentService.findStudentListGrades(id); 
+  }
+}
+```
 
 # Referências 
 
