@@ -15,3 +15,8 @@ Para conexão com o _backend_
 
 Para construção de gráficos
 * ReCharts 
+
+Para layout de páginas 
+* MUI: 
+  * @mui/system @emotion/react @emotion/styled
+  * @mui/styles 
