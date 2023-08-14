@@ -222,7 +222,7 @@ Recebe o id de uma turma e retorna o nome, id e o progresso (em porcentagem) dos
 
 ## Estudantes 
 ### Consultar desempenho de uma turma em cada lista de exercício [GET /students/listgrades/:id] 
-Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id do estudante) e retorna o progresso em cada lista de exercício. A primeira versão foi implementada sem o 'id da turma'. 
+Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id do estudante) e retorna o progresso do estudante em cada lista de exercício. A primeira versão foi implementada sem o 'id da turma'. 
 
 * Request (application/json)
   * Headers
@@ -245,6 +245,28 @@ Recebe, na formatação de consulta, dois parâmetros (o id de uma turma e o id 
 		"progress": 30
 	},
 ]
+```
+
+
+### Consultar as notas de cada prova (avaliação principal) de uma disciplina de um estudante [GET /students/examgrades/:mat] 
+Recebe, na formatação de consulta, um parâmetro (a matrícula do estudante) e retorna as notas e seus respectivos comentários de cada prova.  
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+{
+	"grade1": 9.1, 
+	"comment1": "As explicações sobre o algoritmo desenvolvido ficaram incompletas", 
+	"grade2": null,
+	"comment2": "nan",
+	"grade3": null,
+	"comment3": "nan"
+}
+
 ```
 
 ## Coordenador 
