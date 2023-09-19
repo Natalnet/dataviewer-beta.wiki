@@ -35,10 +35,10 @@ export async function getServerSideProps(context) {
     }
   }
 
-  // Código para recuperar dado, etc. ...
+  // Código para recuperar dados, etc. ...
 
 }
-
+```
 
 ## Referências 
 * [Next.js - Autenticação JWT com back-end próprio - Code/Drops #72](https://www.youtube.com/watch?v=pvrKHpXGO8E) 
