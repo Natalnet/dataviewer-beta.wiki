@@ -11,17 +11,30 @@ Nome: `studentlistgrades`
 
 Exemplo de dados:
 ```json
-{
- 
-  "student_id":"d3f2c224-91bb-4a6a",
-  "lists": [
-    {"description":"Repetição condicional - Lista Resolvida (LOP)","percent": "100.0"},
-    {"description":"Repetição condicional - Lista de Exercícios (LOP)","percent" "100.0"},    
-    {"description":"Repetição contada - Lista Prática (LOP)","percent":"100.0"},
-    {"description":"Repetição contada - Lista de Exercícios (LOP)","percent":"83.33"},    
-    {"description":"Vetores - Lista de Exercícios (LOP)","percent":"85.7142857143"},        
-    {"description":"Repetição condicional - Lista Prática (LOP)","percent":"100.0"},
-    {"description":"Vetores - Lista Prática (LOP)","percent":"100.0"},
-  ]
-}
+[
+  { 
+    "student_id":"d3f2c224-91bb-4a6a-b4b6",
+    "lists":[
+      {"description":"(Lop) Estruturas de decisão - Múltiplas decisões","percent":"100.0"},
+      {"description":"Repetição condicional - Lista Resolvida (LOP)","percent":"100.0"},
+      {"description":"Repetição condicional - Lista de Exercícios (LOP)","percent":"100.0"},
+      {"description":"Laboratório 01 - Expressões Aritméticas","percent":"100.0"},
+      {"description":"Repetição contada - Lista Prática (LOP)","percent":"100.0"},
+      {"description":"Repetição contada - Lista de Exercícios (LOP)","percent": "83.3333333333"},
+      {"description":"Aula - Funções Aritméticas","percent":"100.0"}
+    ]
+  },
+  { 
+    "student_id":"d3f2c224-91bb-4a6a",
+    "lists": [
+      {"description":"Repetição condicional - Lista Resolvida (LOP)","percent": "100.0"},
+      {"description":"Repetição condicional - Lista de Exercícios (LOP)","percent" "100.0"},    
+      {"description":"Repetição contada - Lista Prática (LOP)","percent":"100.0"},
+      {"description":"Repetição contada - Lista de Exercícios (LOP)","percent":"83.33"},    
+      {"description":"Vetores - Lista de Exercícios (LOP)","percent":"85.7142857143"},        
+      {"description":"Repetição condicional - Lista Prática (LOP)","percent":"100.0"},
+      {"description":"Vetores - Lista Prática (LOP)","percent":"100.0"},
+    ]
+  }
+]
 ```
