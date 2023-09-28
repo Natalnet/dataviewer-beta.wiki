@@ -7,5 +7,10 @@
 * **Como** um Estudante, **gostaria** de visualizar as minhas pontuações de presença e de atividades em sala de aula, **para** acompanhar as minhas pontuações de participação no curso (H6). 
 
 ## Referências 
-* [O que são as histórias de usuário e como escrevê-las bem?](http://www2.decom.ufop.br/terralab/o-que-sao-as-historias-de-usuario-e-como-escreve-las-bem/)
-* [André Gomes - Ágil & Projetos](https://www.youtube.com/@AndreGomesagil)
+* [Histórias de Usuários: O Que São e Por Que e Como Utilizá-las](https://www.nimblework.com/pt-br/agile/historias-de-usuarios/)
+* [REQUISITOS ÁGEIS - Como escrever histórias de usuário incríveis!](https://www.youtube.com/watch?v=yG6GUqrje1k)
+* [Histórias de usuários com exemplos e um template](https://www.atlassian.com/br/agile/project-management/user-stories)
+* Livros: 
+  * "User Story Applied: For Agile Software Development" por Mike Cohn 
+  * "User Story Mapping: Discover the Whole Story, Build the Right Product" por Jeff Patton 
+  * "Agile Product Management with Scrum: Creating Products that Customers Love" por Roman Pichler 
