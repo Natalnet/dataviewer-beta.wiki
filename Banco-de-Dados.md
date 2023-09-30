@@ -48,22 +48,24 @@ Exemplo de dados:
 ```json
 [
   {
-    "reg_num": "20234211",
-    "presence1": "90",
-    "activities1": "8.6",
-    "presence2": "70",
-    "activities2": "4.0",
-    "presence3": "null",
-    "activities3": "null"
+    "matricula":"202200",
+    "pres1":"1.0",
+    "ativs1":"1.0",
+    "pres2":"nan",
+    "ativs2":"nan",
+    "pres3":"nan",
+    "ativs3":"nan",
+    "codigoTurma":"lop2023_1t02"  
   },
   {
-    "reg_num": "202342112",
-    "presence1": "70",
-    "activities1": "7.6",
-    "presence2": "70",
-    "activities2": "7.0",
-    "presence3": "null",
-    "activities3": "null"
+    "matricula":"2022010",
+    "pres1":"10.0",
+    "ativs1":"10.0",
+    "pres2":"2.0",
+    "ativs2":"3.0",
+    "pres3":"nan",
+    "ativs3":"nan",
+    "codigoTurma":"lop2023_1t02" 
   }
 ]
 ```
