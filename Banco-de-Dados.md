@@ -7,7 +7,7 @@ Ao contrário dos bancos de dados relacionais tradicionais, o MongoDB não utili
 
 ## Notas nas Listas de um Estudante 
 
-Nome: `studentlistgrades` 
+Nome: `studentparticipations` 
 
 Exemplo de dados:
 ```json
