@@ -247,6 +247,25 @@ Recebe o id do estudante e retorna o progresso do estudante em cada lista de exe
 ]
 ```
 
+### Consultar desempenho de participação de um estudante em cada unidade [GET /students/participations/:mat] 
+Recebe a matrícula do estudante (mat) e retorna o resultado dos minitestes condensados na média e o percentual de presença de cada unidade. 
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+{
+	"presence1": 90,
+	"activities1": 8.6,
+	"presence2": 70,
+	"activities2": 4.0,
+	"presence3": null,
+	"activities3": null
+}
+```
 
 ### Consultar as notas de cada prova (avaliação principal) de uma disciplina de um estudante [GET /students/examgrades/:mat] 
 Recebe, na formatação de consulta, um parâmetro (a matrícula do estudante) e retorna as notas e seus respectivos comentários de cada prova.  
