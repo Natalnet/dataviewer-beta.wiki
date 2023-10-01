@@ -5,6 +5,7 @@
 * **Como** um Professor, **gostaria** de visualizar a quantidade de exercícios resolvidos de um estudante de uma turma, **para** compreender o desempenho do estudante (H4). 
 * **Como** um Estudante, **gostaria** de visualizar as notas de cada unidade de uma disciplina, **para** ter acesso aos resultados das avaliações (H5).  
 * **Como** um Estudante, **gostaria** de visualizar as minhas pontuações de presença e de atividades em sala de aula, **para** acompanhar as minhas pontuações de participação no curso (H6). 
+* **Como** um Estudante, **gostaria** de visualizar as notas nas listas de exercícios em cada unidade de uma disciplina, **para** conhecer o meu progresso no curso (H7). 
 
 ## Referências 
 * [Histórias de Usuários: O Que São e Por Que e Como Utilizá-las](https://www.nimblework.com/pt-br/agile/historias-de-usuarios/)
