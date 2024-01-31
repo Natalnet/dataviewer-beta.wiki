@@ -220,6 +220,38 @@ Recebe o id de uma turma e retorna o nome, id e o progresso (em porcentagem) dos
 ]
 ```
 
+
+### Consultar nomes dos estudantes de uma turma [GET /classes/studantnames/:class_code] 
+
+* Request (application/json)
+  * Headers
+```
+    Authorization: Bearer [access_token]
+```
+  * Response 200 (application/json)
+```json
+[
+	{
+		"name": "BRUNO CARVALHO",
+		"regNum": "20231111",
+		"subClass": "01A"
+	},
+	{
+		"name": "JOSÉ RIBEIRO",
+		"regNum": "20232222",
+		"subClass": "01A"
+	},
+	{
+		"name": "DIOGO SILVA",
+		"regNum": "2023333",
+		"subClass": "01A"
+	}
+]
+```
+
+
+
+
 ## Estudantes 
 ### Consultar desempenho de um estudante em cada lista de exercício [GET /students/listgrades/:id] 
 Recebe o id do estudante e retorna o progresso do estudante em cada lista de exercício. A primeira versão foi implementada sem o 'id da turma'. 
@@ -232,7 +264,7 @@ Recebe o id do estudante e retorna o progresso do estudante em cada lista de exe
   * Response 200 (application/json)
 ```json
 [
-	{
+      {
 		"fullName": "(Lop) Estruturas de decisão - Múltiplas decisões",
 		"progress": 100
 	},
