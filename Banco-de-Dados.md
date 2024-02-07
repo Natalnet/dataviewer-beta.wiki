@@ -5,7 +5,21 @@ Ao contrário dos bancos de dados relacionais tradicionais, o MongoDB não utili
 
 # Coleções de Documentos
 
-## Notas nas Listas de um Estudante 
+## Estudantes 
+
+### Presença nos dias de aula (teórica) 
+
+Nome: `studentfrequencies`
+
+Exemplo de dado: 
+```json
+{
+  "regNum": "234243234", 
+  "classFreqs": [ "2021-10-10", "2021-10-11", "2021-10-12" ]
+}
+```
+
+### Notas nas Listas de um Estudante 
 
 Nome: `studentparticipations` 
 
@@ -41,7 +55,7 @@ Exemplo de dados:
 ]
 ```
 
-## Resultado das notas de participação de um estudante 
+### Resultado das notas de participação de um estudante 
 Nome: `studentlistgrades` 
 
 Exemplo de dados:
