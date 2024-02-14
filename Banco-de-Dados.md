@@ -83,3 +83,21 @@ Exemplo de dados:
   }
 ]
 ```
+
+## Turmas 
+
+### Datas e assuntos das aulas 
+
+Nome: `classclasses` 
+
+Exemplo de dados:
+```json
+{ 
+  "classCode": "lop2023_2t01", 
+  "classTitles": [ 
+    {"date": "2021-10-10", "classTitle": "Aula 1" }, 
+    {"date": "2021-10-11", "classTitle": "Aula 2" },
+    {"date": "2021-10-13", "classTitle": "Aula 3" }  
+  ] 
+} 
+``` 
