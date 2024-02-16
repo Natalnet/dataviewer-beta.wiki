@@ -24,7 +24,11 @@ export async function getServerSideProps(context) {
 
 }
 ```
+### Erro de renderização de componente 
 
+Falhou porque a UI inicial não corresponde ao que foi renderizado no servidor. 
+
+ver: https://nextjs.org/docs/messages/react-hydration-error#solution-2-disabling-ssr-on-specific-components
 
 ## Backend 
 ### Desenvolvimento de um Módulo 
