@@ -50,8 +50,17 @@ gcloud config set project $Env:PROJECT_ID
 
 gcloud builds submit --tag gcr.io/$Env:PROJECT_ID/api-dataviewer --project $Env:PROJECT_ID 
 
-gcloud run deploy --image gcr.io/$Env:PROJECT_ID/api-dataviewer --project $Env:PROJECT_ID --platform managed --set-env-vars FOO=bar,NODE_ENV="test" 
+gcloud run deploy --image gcr.io/$Env:PROJECT_ID/api-dataviewer --project $Env:PROJECT_ID --platform managed --env-vars-file .env.yaml 
+```
+
+
+Exemplo de formatação do arquivo .env.yaml:
+```yaml 
+DATABASE_HOST: "<host>"
+NODE_ENV: "test"
 ```
 
 Sugestões para estudo: 
 * [Deploy a Serverless NestJS App to Google Cloud Run](https://www.youtube.com/watch?v=ZmfDlUAokYc)
+* 
+* [Como definir variáveis de ambiente de execução - gcloud](https://cloud.google.com/functions/docs/configuring/env-var?hl=pt-br)
