@@ -62,5 +62,5 @@ NODE_ENV: "test"
 
 Sugestões para estudo: 
 * [Deploy a Serverless NestJS App to Google Cloud Run](https://www.youtube.com/watch?v=ZmfDlUAokYc)
-* 
+* [Instalação do GCloud no Windows](https://cloud.google.com/sdk/docs/install?hl=pt-br)
 * [Como definir variáveis de ambiente de execução - gcloud](https://cloud.google.com/functions/docs/configuring/env-var?hl=pt-br)
