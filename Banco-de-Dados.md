@@ -21,7 +21,7 @@ Exemplo de dado:
 
 ### Notas nas Listas de um Estudante 
 
-Nome: `studentlistgrades` 
+Nome: `studentparticipations` 
 
 Exemplo de dados:
 ```json
