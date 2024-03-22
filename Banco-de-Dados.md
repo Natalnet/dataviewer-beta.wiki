@@ -29,6 +29,7 @@ Exemplo de dados:
   { 
     "student_id":"d3f2c224-91bb-4a6a-b4b6",
     "reg_num":"20213232",
+    "classCode" : "lopXXXX",
     "lists":[
       {"description":"(Lop) Estruturas de decisão - Múltiplas decisões","percent":"100.0"},
       {"description":"Repetição condicional - Lista Resolvida (LOP)","percent":"100.0"},
@@ -42,6 +43,7 @@ Exemplo de dados:
   { 
     "student_id":"d3f2c224-91bb-4a6a",
     "reg_num":"20213232",
+    "classCode" : "lopXXXX",
     "lists": [
       {"description":"Repetição condicional - Lista Resolvida (LOP)","percent": "100.0"},
       {"description":"Repetição condicional - Lista de Exercícios (LOP)","percent" "100.0"},    
