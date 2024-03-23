@@ -54,15 +54,15 @@ Exemplo:
 
 * ID_turma 
 * Datas:
-  * Dia, mês, ano, quantidade de submissões 
+  * AAAA-MM-DD (ano, mês e dia), quantidade de submissões 
 
 ```json
 {"class_id":"59dfe476-1325", "dates":
  [
-  {"date":["day":2,"month":10,"year":2022], "qtdSubmPDay": 5},
-  {"date":["day":3,"month":10,"year":2022], "qtdSubmPDay": 20},
-  {"date":["day":4,"month":10,"year":2022], "qtdSubmPDay": 24},
-  {"date":["day":5,"month":10,"year":2022], "qtdSubmPDay": 2}
+  {"date":"2023-03-15", "qtdSubmPDay": 5},
+  {"date":"2023-03-16", "qtdSubmPDay": 20},
+  {"date":"2023-03-17", "qtdSubmPDay": 24},
+  {"date":"2023-03-18", "qtdSubmPDay": 2}
  ]
 }
 ```
