@@ -3,7 +3,7 @@
 As seções seguintes apresentam os dados para cada 'coleção de documentos' da base de dados. 
 ### Turma 
 
-* Descrição da Turma 
+* Descrição da turma 
 * Ano 
 * Semestre 
 * ID_turma 
@@ -18,7 +18,7 @@ As seções seguintes apresentam os dados para cada 'coleção de documentos' da
 }
 ``` 
 
-### Turma de Estudantes 
+### Estudantes de uma turma
 
 Uma lista de estudantes 
 * ID_turma 
@@ -34,7 +34,7 @@ Uma lista de estudantes
 }
 ``` 
 
-### Listas de Exercícios da Turma 
+### Listas de exercícios da Turma 
 
 * ID_turma 
 * Listas: 
