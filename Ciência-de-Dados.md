@@ -73,17 +73,17 @@ Extrai a quantidade de questões que o estudante acertou, errou e não fez em ca
  
 * ID_Estudante  
 * Listas: 
-  * Lista A, qt acerto, qt acerto parcial, qt não fez  
-  * Lista B, qt acerto, qt acerto parcial, qt não fez
-  * Lista C, qt acerto, qt acerto parcial, qt não fez 
-  * Lista D, qt acerto, qt acerto parcial, qt não fez
+  * Lista A, acertos total, acertos parcial, não feitas
+  * Lista B, acertos total, acertos parcial, não feitas
+  * Lista C, acertos total, acertos parcial, não feitas
+  * Lista D, acertos total, acertos parcial, não feitas
 
 Exemplo:
 ```json
 {"class_id":"59dfe476-1325", "lists":
  [
-  {"subject": "Operadores Aritméticos", "all":"23", "partial":"34", "no_answer":30},
-  {"subject": "Estruturas Condicionais", "all":"3", "partial":"4", "no_answer":45},
+  {"subject": "Operadores Aritméticos - Prática", "all":"23", "partial":"34", "no_answer":30},
+  {"subject": "Estruturas Condicionais - Prática", "all":"3", "partial":"4", "no_answer":45},
  ]
 }
 ``` 
