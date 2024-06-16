@@ -59,10 +59,10 @@ Exemplo:
 ```json
 {"class_id":"59dfe476-1325", "dates":
  [
-  {"date":"2023-03-15", "qtdSubmPDay": 5},
-  {"date":"2023-03-16", "qtdSubmPDay": 20},
-  {"date":"2023-03-17", "qtdSubmPDay": 24},
-  {"date":"2023-03-18", "qtdSubmPDay": 2}
+  {"date":"2023-03-15", "submissions": 5},
+  {"date":"2023-03-16", "submissions": 20},
+  {"date":"2023-03-17", "submissions": 24},
+  {"date":"2023-03-18", "submissions": 2}
  ]
 }
 ```
