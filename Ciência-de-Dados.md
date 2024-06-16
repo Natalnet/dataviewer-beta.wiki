@@ -69,51 +69,64 @@ Exemplo:
 
 ### Desempenho do aluno por lista
 
-Organiza a quantidade de questões que o estudante acertou, errou e não fez. 
+Extrai a quantidade de questões que o estudante acertou, errou e não fez em cada lista de exercício. 
  
 * ID_Estudante  
 * Listas: 
-  * Lista A, qt acerto, qt acerto parcial, qt erro, qt não fez  
-  * Lista B, qt acerto, qt acerto parcial, qt erro, qt não fez
-  * Lista C, qt acerto, qt acerto parcial, qt erro, qt não fez 
-  * Lista D, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Lista A, qt acerto, qt acerto parcial, qt não fez  
+  * Lista B, qt acerto, qt acerto parcial, qt não fez
+  * Lista C, qt acerto, qt acerto parcial, qt não fez 
+  * Lista D, qt acerto, qt acerto parcial, qt não fez
 
+Exemplo:
+```json
+{"class_id":"59dfe476-1325", "lists":
+ [
+  {"subject": "Operadores Aritméticos", "all":"23", "partial":"34", "no_answer":30},
+  {"subject": "Estruturas Condicionais", "all":"3", "partial":"4", "no_answer":45},
+ ]
+}
+``` 
 ### Desempenho da turma por lista
 
-Organiza a quantidade de questões que a turma acertou, errou e não fez. Pode ser feito a partir do somatório dos desempenhos dos estudantes da turma. 
+Mostra o progresso da turma nas listas de exercícios. Para cada lista de exercício contar o desempenho de cada aluno levando em conta a quantidade de questões que os alunos fizeram totalmente, fizeram parcialmente ou não fizeram. 
  
 * ID_Turma  
 * Listas: 
-  * Lista A, qt acerto, qt acerto parcial, qt erro, qt não fez  
-  * Lista B, qt acerto, qt acerto parcial, qt erro, qt não fez
-  * Lista C, qt acerto, qt acerto parcial, qt erro, qt não fez 
-  * Lista D, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Lista A, fizeram totalmente, fizeram parcialmente, não fizeram  
+  * Lista B, fizeram totalmente, fizeram parcialmente, não fizeram
+  * Lista C, fizeram totalmente, fizeram parcialmente, não fizeram
+  * Lista D, fizeram totalmente, fizeram parcialmente, não fizeram
 
 Exemplo: 
 ```json
 {"class_id":"59dfe476-1325", "lists":
  [
-  {"description": "Opeardores Lógicos", "qt_acertos":"20", "qt_erros":"60", "qt_nao_fez":"70"  },
-  {"description": "Estruturas Condicionais", "qt_acertos":"15", "qt_erros":"33", "qt_nao_fez":"56"}
+  {"description": "Opeardores Aritméticos - Prática", "completely":"20", "partially":"60", "none":"70"  },
+  {"description": "Opeardores Aritméticos - Resolvida", "completely":"23", "partially":"40", "none":"80"  },
+  {"description": "Estruturas Condicionais - Exercício", "completely":"15", "partially":"33", "none":"56"}
  ]
 }
 ``` 
  
 
 ### Desempenho do aluno por assunto
+
+Considerando um aluno, para cada lista contar quantas questões foram feitas totalmente, parcialmente e não respondidas. 
+
 * ID_Estudante  
 * Assuntos: 
-  * Operadores, qt acerto, qt acerto parcial, qt erro, qt não fez
-  * Condições, qt acerto, qt acerto parcial, qt erro, qt não fez
-  * Repetição, qt acerto, qt acerto parcial, qt erro, qt não fez
-  * Vetores, qt acerto, qt acerto parcial, qt erro, qt não fez
+  * Operadores, acertos total, acertos parcial, não feitas
+  * Condições, acertos total, acertos parcial, não feitas
+  * Repetição, acertos total, acertos parcial, não feitas
+  * Vetores, acertos total, acertos parcial, não feitas
 
 Exemplo:
 ```json
 {"class_id":"59dfe476-1325", "lists":
  [
-  {"subject": "Operadores Aritméticos", "hits":"23", "errors":"5", "partial":"34", "no answer":30},
-  {"subject": "Estruturas Condicionais", "hits":"3", "errors":"15", "partial":"4", "no answer":45},
+  {"subject": "Operadores Aritméticos", "all":"23", "partial":"34", "no_answer":30},
+  {"subject": "Estruturas Condicionais", "all":"3", "partial":"4", "no_answer":45},
  ]
 }
 ``` 
