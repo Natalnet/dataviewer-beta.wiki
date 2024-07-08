@@ -1,5 +1,6 @@
 # Projeto _DataViewer_ 
 
+Dataviewer é uma ferramenta de análise de dados que apresenta informações relevantes para o professor e aluno, para contribuir com a implementação da educação 4.0. A plataforma digital fornece uma visão geral para o professor sobre o aprendizado dos seus alunos, via dashboard. Enquanto no ambiente do aluno são fornecidos feedbacks relacionados à assimilação do conteúdo e funcionalidades que estimulam o aprendizado de forma personalizada. Tudo isso em tempo real e de forma automatizada.
 
 ## Para conhecer o projeto 
 
