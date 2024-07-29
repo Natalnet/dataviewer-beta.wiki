@@ -65,22 +65,22 @@ Exemplo de dados:
 [
   {
     "matricula":"202200",
-    "pres1":"1.0",
-    "ativs1":"1.0",
-    "pres2":"nan",
-    "ativs2":"nan",
-    "pres3":"nan",
-    "ativs3":"nan",
+    "presenca1":"1.0",
+    "atividade1":"1.0",
+    "presenca2":"nan",
+    "atividade2":"nan",
+    "presenca3":"nan",
+    "atividade3":"nan",
     "codigoTurma":"lop2023_1t02"  
   },
   {
     "matricula":"2022010",
-    "pres1":"10.0",
-    "ativs1":"10.0",
-    "pres2":"2.0",
-    "ativs2":"3.0",
-    "pres3":"nan",
-    "ativs3":"nan",
+    "presenca1":"10.0",
+    "atividade1":"10.0",
+    "presenca2":"2.0",
+    "atividade2":"3.0",
+    "presenca3":"nan",
+    "atividade3":"nan",
     "codigoTurma":"lop2023_1t02" 
   }
 ]
