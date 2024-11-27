@@ -6,6 +6,11 @@
 * **Como** um Professor, **gostaria** de visualizar a quantidade de exercícios resolvidos de um estudante de uma turma, **para** compreender o desempenho do estudante (H04). 
 * **Como** um Professor, **gostaria** de visualizar o desempenho geral de cada aluno de uma turma, em relação à participação, exercícios e avaliações em cada unidade, **para** acompanhar o desempenho de cada estudante (H08). 
 * **Como** um Professor, **gostaria** de visualizar a quantidade de presença dos alunos em cada dia de aula, **para** compreender o engajamento ou a presença dos estudantes (H09). 
+* **Como** um estudante, **gostaria** de visualizar o meu desempenho em relação aos exercícios de programação, **para** acompanhar o meu progresso no curso (H10). 
+* **Como** um estudante, **gostaria** de visualizar o meu desempenho em relação aos projetos e provas, **para** acompanhar o meu progresso no curso (H11). 
+* **Como** um estudante, **gostaria** de visualizar o meu desempenho em relação a minha participação no curso, **para** acompanhar o meu progresso no curso (H12). 
+
+
 
 
 ### Estudante 
