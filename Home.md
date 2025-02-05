@@ -10,18 +10,3 @@ Dataviewer é uma ferramenta de análise de dados que apresenta informações re
 
 ## Como colaborar 
 * https://dataviewer-onboarding.vercel.app/ 
-
-## Bibliotecas utilizadas no _Frontend_
-Para gerenciamento de cookies
-* Nookies 
-
-Para conexão com o _backend_ 
-* Axios
-
-Para construção de gráficos
-* ReCharts 
-
-Para layout de páginas 
-* MUI: 
-  * @mui/system @emotion/react @emotion/styled
-  * @mui/styles 
