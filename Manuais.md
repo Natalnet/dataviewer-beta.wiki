@@ -1,6 +1,21 @@
 ## Frontend 
 
 
+### Bibliotecas utilizadas no _Frontend_
+Para gerenciamento de cookies
+* Nookies 
+
+Para conexão com o _backend_ 
+* Axios
+
+Para construção de gráficos
+* ReCharts 
+
+Para layout de páginas 
+* MUI: 
+  * @mui/system @emotion/react @emotion/styled
+  * @mui/styles 
+
 ### Controle de acesso às páginas 
 
 As páginas são de acesso restrito e para ter acesso o usuário precisa estar logado. O controle de acesso é realizado por meio de um _token_ fornecido pelo _backend_ no login. Toda vez que o usuário tenta acessar uma página é checado no lado do servidor do NextJS se o usuário possui um _cookie_ válido com o _token_. Caso o usuário não tenho o _token_, será redirecionado para a página de login. 
