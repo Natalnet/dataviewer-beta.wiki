@@ -1,13 +1,11 @@
 ## Listagem 
 ### Professor 
-* **Como** um Professor, **gostaria** de visualizar o progresso dos estudantes de uma turma em relação aos exercícios práticos de programação, **para** acompanhar a evolução do aprendizado da turma (H01). 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de submissões dos estudantes da minha turma, **para** conhecer mais sobre o engajamento da turma nas atividades do curso (H02). 
+* **Como** um Professor, **gostaria** de visualizar o progresso dos estudantes de uma turma em relação as listas de exercícios de programação, **para** acompanhar a evolução dos estudantes de uma turma (H01). 
+* **Como** um Professor, **gostaria** de visualizar a quantidade de submissões dos estudantes da minha turma, **para** conhecer mais sobre o engajamento da turma nas listas de exercícios (H02). 
 * **Como** um Professor, **gostaria** de visualizar o ranking de estudantes de uma turma, **para** fornecer suporte aos que estão com mais dificuldade e para apresentar novos desafios aos que estão progredindo mais rápido (H03).  
-* **Como** um Professor, **gostaria** de visualizar a quantidade de exercícios resolvidos de um estudante de uma turma, **para** compreender o desempenho do estudante (H04). 
-* **Como** um Professor, **gostaria** de visualizar o desempenho geral de cada aluno de uma turma, em relação à participação, exercícios e avaliações em cada unidade, **para** acompanhar o desempenho de cada estudante (H08). 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de presença dos alunos em cada dia de aula, **para** compreender o engajamento ou a presença dos estudantes (H09). 
-
-
+* **Como** um Professor, **gostaria** de visualizar o progresso de um estudante de uma turma nas listas de exercícios, **para** acompanhar a evolução deste estudante (H04). 
+* **Como** um Professor, **gostaria** de visualizar o desempenho geral de um estudante de uma turma, em relação à participação, exercícios e avaliações em cada unidade, **para** acompanhar o desempenho deste estudante (H08). 
+* **Como** um Professor, **gostaria** de visualizar a quantidade de presença dos alunos em cada dia de aula, **para** compreender o engajamento ou a presença dos estudantes na turma (H09). 
 
 
 ### Estudante 
