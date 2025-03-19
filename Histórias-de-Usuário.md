@@ -1,3 +1,44 @@
+# 📜 **Rascunho - Histórias de Usuário – Sistema de Indicadores de Aprendizado**  
+
+## 🎯 **Visão Geral**  
+Este projeto consiste no desenvolvimento de um **Sistema Web de Indicadores de Aprendizado, DataViewer**, voltado para professores acompanharem o desempenho de alunos de programação. O sistema exibe métricas detalhadas, rankings, gráficos e relatórios personalizados para facilitar a análise da evolução dos estudantes.  
+
+## 🏠 **1. Autenticação e Acesso**  
+- **Como professor**, quero poder fazer login no sistema usando um **usuário e senha**, para acessar meus dados de forma segura sem depender de serviços externos.
+- **Como professor**, quero fazer login no sistema usando minha conta Google, para acessar rapidamente meus dados sem precisar lembrar de uma senha extra.  
+- **Como professor**, quero recuperar minha senha caso a esqueça, para não perder o acesso ao sistema.  
+
+---
+
+## 📊 **2. Dashboard Principal**  
+- **Como professor**, quero visualizar o progresso da turma por unidade em **percentual de conclusão**, para entender rapidamente o desempenho geral.  
+- **Como professor**, quero ver um **ranking dos alunos que mais submeteram respostas na semana**, para identificar os mais ativos.  
+- **Como professor**, quero acessar um **ranking dos alunos com maior pontuação**, para saber quem está se destacando nos exercícios.  
+- **Como professor**, quero receber **alertas sobre alunos em risco de evasão**, para agir preventivamente.  
+
+---
+
+## 🎯 **3. Progresso Individual**  
+- **Como professor**, quero visualizar **o progresso detalhado de um aluno**, incluindo seu percentual de conclusão por unidade e listas de exercícios, para avaliar seu desenvolvimento.  
+- **Como professor**, quero ver a **pontuação do aluno**, considerando acertos totais e parciais, para entender seu nível de domínio dos conteúdos.  
+- **Como professor**, quero visualizar o **tempo médio gasto pelo aluno em cada lista**, para identificar dificuldades e padrões de estudo.  
+
+* **Como** um Professor, **gostaria** de visualizar a quantidade de estudantes, de uma das minhas turmas, que realizaram as listas de exercícios de programação, **para** acompanhar o progresso dos estudantes da turma (H01). 
+
+---
+
+## 🏆 **4. Rankings e Gamificação**  
+- **Como professor**, quero acessar um **ranking semanal** dos alunos que mais fizeram submissões, para acompanhar o engajamento da turma.  
+- **Como professor**, quero acessar um **ranking de pontuação** baseado nos exercícios concluídos, considerando acertos totais e parciais, para premiar os melhores desempenhos.  
+- **Como professor**, quero que os alunos recebam **medalhas virtuais** conforme avançam no aprendizado, para incentivá-los a continuar estudando.  
+- **Como professor**, quero poder filtrar os rankings por **período** (semana, mês, semestre), para análises comparativas.  
+
+---
+ 
+
+
+ 
+
 ## Listagem 
 ### Professor 
 * **Como** um Professor, **gostaria** de visualizar a quantidade de estudantes, de uma das minhas turmas, que realizaram as listas de exercícios de programação, **para** acompanhar o progresso dos estudantes da turma (H01). 
@@ -18,8 +59,13 @@
 * **Como** um Estudante, **gostaria** de visualizar o resultado detalhado de cada atividade de participação em aula, **para** acompanhar o meu progresso no curso (H13).   
 
 
+ 
+
+
+
 
 ## Referências 
+* ChatGPT
 * [Histórias de Usuários: O Que São e Por Que e Como Utilizá-las](https://www.nimblework.com/pt-br/agile/historias-de-usuarios/)
 * [REQUISITOS ÁGEIS - Como escrever histórias de usuário incríveis!](https://www.youtube.com/watch?v=yG6GUqrje1k)
 * [Histórias de usuários com exemplos e um template](https://www.atlassian.com/br/agile/project-management/user-stories)
