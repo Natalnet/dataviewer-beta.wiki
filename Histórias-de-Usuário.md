@@ -49,47 +49,61 @@ Este projeto consiste no desenvolvimento de um **Sistema Web de Indicadores de A
 
 ---
 
+## 🎓 Progresso do Estudante no Curso
 
-## 🎯 **3. Progresso Individual**  
-- **Como professor**, quero visualizar **o progresso detalhado de um aluno**, incluindo seu percentual de conclusão por unidade e listas de exercícios, para avaliar seu desenvolvimento.  
-- **Como professor**, quero ver a **pontuação do aluno**, considerando acertos totais e parciais, para entender seu nível de domínio dos conteúdos.  
-- **Como professor**, quero visualizar o **tempo médio gasto pelo aluno em cada lista**, para identificar dificuldades e padrões de estudo.  
+### 📈 1. Visão Geral de Desempenho
+- **Como estudante**, quero visualizar meu desempenho geral em projetos, provas, exercícios de programação e participação, para acompanhar meu progresso no curso. 
 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de estudantes, de uma das minhas turmas, que realizaram as listas de exercícios de programação, **para** acompanhar o progresso dos estudantes da turma (H01). 
+### 🧪 2. Exercícios de Programação
+- **Como estudante**, quero visualizar meu desempenho geral nas listas de exercícios de programação, para entender minha evolução nas atividades práticas. 
+- **Como estudante**, quero visualizar meu desempenho detalhado nos exercícios de programação por assunto, incluindo tentativas, acertos parciais e tempo de resolução, para identificar meus pontos fortes e fracos.  
+
+### 📝 3. Projetos e Provas
+- **Como estudante**, quero visualizar meu desempenho geral em projetos e provas, para acompanhar meu rendimento nas avaliações formais do curso. 
+
+### 🙋 4. Participação em Aula
+- **Como estudante**, quero visualizar meu desempenho geral nas atividades de participação em aula, para acompanhar meu envolvimento nas aulas. 
+- **Como estudante**, quero visualizar o resultado detalhado de cada atividade de participação, para entender como fui avaliado em cada uma delas.  
+
+## 📚 5. Notas por Unidade
+- **Como estudante**, quero visualizar minhas notas organizadas por unidade do curso, para acompanhar meu progresso no curso.  
+
+## 📅 6. Frequência
+- **Como estudante**, quero visualizar minhas faltas por dia de aula, para acompanhar minha presença no curso e evitar reprovação por frequência. 
 
 ---
 
-## 🏆 **4. Rankings e Gamificação**  
-- **Como professor**, quero acessar um **ranking semanal** dos alunos que mais fizeram submissões, para acompanhar o engajamento da turma.  
-- **Como professor**, quero acessar um **ranking de pontuação** baseado nos exercícios concluídos, considerando acertos totais e parciais, para premiar os melhores desempenhos.  
-- **Como professor**, quero que os alunos recebam **medalhas virtuais** conforme avançam no aprendizado, para incentivá-los a continuar estudando.  
-- **Como professor**, quero poder filtrar os rankings por **período** (semana, mês, semestre), para análises comparativas.  
+## Progresso Individual e Coletivo dos Estudantes
 
+### 👤 1. Progresso Individual do Estudante
+- **Como professor**, quero visualizar o progresso detalhado de um aluno, incluindo seu percentual de conclusão por unidade e listas de exercícios, para avaliar seu desenvolvimento.  
+- **Como professor**, quero ver a pontuação do aluno por assunto, considerando acertos totais e parciais, para entender seu nível de domínio dos conteúdos.  
+- **Como professor**, quero visualizar o tempo médio gasto pelo aluno em cada lista, para identificar dificuldades e padrões de estudo. 
+
+### 🧑‍🤝‍🧑 2. Progresso Coletivo da Turma
+- **Como professor**, quero visualizar a quantidade de estudantes de uma turma que realizaram as listas de exercícios de programação, para acompanhar o progresso dos estudantes da turma. 
+- **Como professor**, quero visualizar a quantidade de submissões de exercícios feitas por dia na turma, para monitorar o engajamento diário dos alunos. 
+
+---
+
+## 🏆 Rankings e Gamificação
+
+### 📊 1. Rankings de Engajamento e Desempenho
+- **Como professor**, quero visualizar um ranking semanal dos alunos que mais fizeram submissões de exercícios, para acompanhar o engajamento da turma. 
+- **Como professor**, quero visualizar um ranking de pontuação baseado nos exercícios concluídos (acertos totais), para identificar os alunos com melhor desempenho.  
+- **Como professor**, quero poder filtrar os rankings por período (semana, mês, semestre), para realizar análises comparativas do desempenho dos alunos ao longo do tempo.
+
+## 🏅 2. Sistema de Medalhas e Recompensas
+- **Como professor**, quero que os alunos recebam medalhas virtuais conforme avançam nas atividades e atingem metas, para incentivar a continuidade do estudo. 
 ---
  
 
 
  
 
-## Listagem 
-### Professor 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de estudantes, de uma das minhas turmas, que realizaram as listas de exercícios de programação, **para** acompanhar o progresso dos estudantes da turma (H01). 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de submissões dos estudantes de uma das minhas turmas, **para** conhecer mais sobre o engajamento da turma nas listas de exercícios (H02). 
-* **Como** um Professor, **gostaria** de visualizar o ranking de estudantes de uma turma em relação a quantidade de exercícios resolvidos, **para** fornecer suporte aos que estão com mais dificuldade e para apresentar novos desafios aos que estão progredindo mais rápido (H03).  
-* **Como** um Professor, **gostaria** de visualizar a quantidade exercícios resolvidos de um estudante de uma turma nas listas de exercícios, **para** acompanhar o progresso deste estudante (H04). 
-* **Como** um Professor, **gostaria** de visualizar o desempenho geral de um estudante de uma turma, em relação à participação, exercícios e avaliações em cada unidade, **para** acompanhar o desempenho deste estudante (H08). 
-* **Como** um Professor, **gostaria** de visualizar a quantidade de estudantes presentes em cada dia de aula, **para** compreender o engajamento dos estudantes na turma (H09). 
+ 
 
-
-### Estudante 
-* **Como** um estudante, **gostaria** de visualizar o meu desempenho geral em relação aos projetos e provas, **para** acompanhar o meu progresso no curso (H05). 
-* **Como** um estudante, **gostaria** de visualizar o meu desempenho geral em relação a minhas atividades de participação no curso, **para** acompanhar o meu progresso no curso (H06). 
-* **Como** um estudante, **gostaria** de visualizar o meu desempenho geral em relação aos exercícios de programação, **para** acompanhar o meu progresso no curso (H07).
-* **Como** um estudante, **gostaria** de visualizar o meu desempenho geral em relação as notas de cada unidade, **para** acompanhar o meu progresso no curso (H10). 
-* **Como** um estudante, **gostaria** de visualizar o meu desempenho detalhado em relação aos exercícios de programação, **para** acompanhar o meu progresso no curso (H11).
-* **Como** um Estudante, **gostaria** de visualizar as minhas faltas em cada dia de aula, **para** acompanhar a minha presença no curso (H12).   
-* **Como** um Estudante, **gostaria** de visualizar o resultado detalhado de cada atividade de participação em aula, **para** acompanhar o meu progresso no curso (H13).   
-
+ 
 
  
 
