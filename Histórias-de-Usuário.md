@@ -94,7 +94,7 @@ Este projeto consiste no desenvolvimento de um **Sistema Web de Indicadores de A
 - **Como professor**, quero poder filtrar os rankings por período (semana, mês, semestre), para realizar análises comparativas do desempenho dos alunos ao longo do tempo.
 
 ## 🏅 2. Sistema de Medalhas e Recompensas
-- **Como professor**, quero que os alunos recebam medalhas virtuais conforme avançam nas atividades e atingem metas, para incentivar a continuidade do estudo. 
+- **Como professor**, quero que os alunos recebam medalhas virtuais conforme avançam nas atividades e atingem metas (aprovação nas unidades), para incentivar a continuidade do estudo. 
 ---
  
 
