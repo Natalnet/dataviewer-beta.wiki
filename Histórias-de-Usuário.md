@@ -1,4 +1,4 @@
-# 📜 **Rascunho - Histórias de Usuário – Sistema de Indicadores de Aprendizado**  
+# 📜 **Histórias de Usuário – Sistema de Indicadores de Aprendizado**  
 
 ## 🎯 **Visão Geral**  
 Este projeto consiste no desenvolvimento de um **Sistema Web de Indicadores de Aprendizado, DataViewer**, voltado para professores acompanharem o desempenho de alunos de programação. O sistema exibe métricas detalhadas, rankings, gráficos e relatórios personalizados para facilitar a análise da evolução dos estudantes.  
