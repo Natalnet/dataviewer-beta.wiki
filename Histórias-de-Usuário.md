@@ -3,20 +3,52 @@
 ## 🎯 **Visão Geral**  
 Este projeto consiste no desenvolvimento de um **Sistema Web de Indicadores de Aprendizado, DataViewer**, voltado para professores acompanharem o desempenho de alunos de programação. O sistema exibe métricas detalhadas, rankings, gráficos e relatórios personalizados para facilitar a análise da evolução dos estudantes.  
 
-## 🏠 **1. Autenticação e Acesso**  
+## 🏠 **Autenticação e Acesso**  
 - **Como professor**, quero poder fazer login no sistema usando um **usuário e senha**, para acessar meus dados de forma segura sem depender de serviços externos.
 - **Como professor**, quero fazer login no sistema usando minha conta Google, para acessar rapidamente meus dados sem precisar lembrar de uma senha extra.  
+- **Como estudante**, quero fazer login no sistema usando minha conta Google, para acessar rapidamente meus dados sem precisar lembrar de uma senha extra.  
 - **Como professor**, quero recuperar minha senha caso a esqueça, para não perder o acesso ao sistema.  
 
 ---
 
-## 📊 **2. Dashboard Principal**  
-- **Como professor**, quero visualizar o progresso da turma por unidade em **percentual de conclusão**, para entender rapidamente o desempenho geral.  
+## 📊 Dashboard Principal do Professor
+
+### 📈 1. Progresso da Turma
+- **Como professor**, quero visualizar o progresso da turma por unidade em **percentual de conclusão**, para entender rapidamente o desempenho geral.
+
+### 🏆 2. Rankings de Desempenho
 - **Como professor**, quero ver um **ranking dos alunos que mais submeteram respostas na semana**, para identificar os mais ativos.  
-- **Como professor**, quero acessar um **ranking dos alunos com maior pontuação**, para saber quem está se destacando nos exercícios.  
-- **Como professor**, quero receber **alertas sobre alunos em risco de evasão**, para agir preventivamente.  
+- **Como professor**, quero acessar um **ranking dos alunos com maior pontuação (questões corretas)**, para saber quem está se destacando nos exercícios. 
+
+### 🚨 3. Alunos em Risco
+- **Como professor**, quero visualizar **os alunos em risco de desistir da disciplina (não fazer mais exercícios)**, para agir preventivamente.
+---
+
+
+## 🎯 Dashboard do Estudante
+
+### 📈 1. Visão Geral de Desempenho
+- **Como estudante**, quero visualizar meu desempenho geral no curso, incluindo projetos, provas, exercícios de programação e atividades de participação, para acompanhar meu progresso de forma clara.
+
+### 🧪 2. Exercícios de Programação
+- **Como estudante**, quero visualizar meu desempenho geral nos exercícios de programação, para entender meu progresso nas práticas da disciplina.  
+- **Como estudante**, quero visualizar meu desempenho detalhado nos exercícios de programação por assuntos, incluindo total de tentativas, acertos parciais e tempo gasto, para identificar em quais assuntos tenho mais dificuldade.
+
+### 📚 3. Notas por Unidade
+- **Como estudante**, quero visualizar minhas notas organizadas por unidade do curso, para acompanhar meu desempenho no curso.
+
+### 📝 4. Projetos e Provas
+- **Como estudante**, quero visualizar minhas notas em projetos e provas, para entender meu desempenho nas avaliações formais do curso.
+
+### 🙋 5. Participação em Aula
+- **Como estudante**, quero visualizar meu desempenho geral em atividades de participação, para acompanhar minha evolução no curso.  
+- **Como estudante**, quero visualizar o resultado detalhado de cada atividade de participação, para entender como fui avaliado em cada uma delas.
+
+### 📅 6. Frequência
+- **Como estudante**, quero visualizar minhas faltas por dia de aula, para acompanhar minha presença no curso e evitar problemas com frequência.
 
 ---
+
 
 ## 🎯 **3. Progresso Individual**  
 - **Como professor**, quero visualizar **o progresso detalhado de um aluno**, incluindo seu percentual de conclusão por unidade e listas de exercícios, para avaliar seu desenvolvimento.  
